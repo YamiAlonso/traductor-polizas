@@ -4,6 +4,23 @@
 
 Aplicación web que ayuda a cualquier persona en Argentina a **elegir una cobertura de seguro** (Auto, Hogar o Viaje) y a **entender la letra chica** de su póliza, sin tecnicismos.
 
+**👉 [Probala online](https://yamialonso.github.io/traductor-polizas/)**
+
+![Resultado del recomendador en escritorio](docs/escritorio-resultado.png)
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/mobile-pregunta.png" alt="Pregunta del simulador en mobile" width="240"></td>
+    <td align="center"><img src="docs/mobile-resultado.png" alt="Recomendación en mobile" width="240"></td>
+    <td align="center"><img src="docs/mobile-diccionario.png" alt="Diccionario de letra chica en mobile" width="240"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Una pregunta por pantalla</sub></td>
+    <td align="center"><sub>Recomendación con motivos</sub></td>
+    <td align="center"><sub>Diccionario de letra chica</sub></td>
+  </tr>
+</table>
+
 ---
 
 ## El problema
